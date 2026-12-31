@@ -1,0 +1,6 @@
+{
+  "name": "Wonder Craig 2026",
+  "description": "A lifelike 2D platformer adventure across five procedural biomes featuring offscreen fBm/Worley textures, dynamic half-res lightmaps, analytical 2-bone IK, Verlet physics chains, and Web Audio foley with biome convolution reverb.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
