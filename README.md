@@ -70,6 +70,7 @@ npm run preview
 ├── docs/
 │   └── screenshots/         # Live desktop & mobile screenshots for README
 ├── index.html               # App entry HTML & page metadata
+├── LICENSE                  # MIT License
 ├── package.json             # Scripts and dependencies
 ├── src/
 │   ├── App.tsx              # HUD, Stage 1–666 picker, overlays, and touch controls
@@ -89,3 +90,7 @@ npm run preview
 
 - **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons
 - **Rendering & Audio**: HTML5 Canvas 2D, Web Audio API
+
+## License
+
+Created by Craig (`Craighckby@gmail.com`). Licensed under the [MIT License](LICENSE).
