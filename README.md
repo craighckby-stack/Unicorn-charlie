@@ -2,6 +2,16 @@
 
 A photorealistic, 35mm-backdrop 2D action platformer built with React, TypeScript, HTML5 Canvas, and Web Audio. Ride astride **Starlight the Unicorn** as Craig across **666 unique multi-directional realms**, loot hidden treasure chests, unleash horn blasts and unicorn rushes, and duel rival unicorn bosses on every single stage.
 
+## Screenshots
+
+| Title Screen & Stage 1–666 Picker | Green Valley Multi-Tier Action |
+| :---: | :---: |
+| ![Title Screen](docs/screenshots/title-screen.png) | ![Green Valley Gameplay](docs/screenshots/gameplay-action.png) |
+
+| Volcanic Caves Rival Unicorn Boss Fight | Mobile Touch Controls |
+| :---: | :---: |
+| ![Rival Unicorn Boss Fight](docs/screenshots/boss-battle.png) | <img src="docs/screenshots/mobile-controls.png" alt="Mobile Touch Controls" width="320" /> |
+
 ## Features
 
 - **666 Unique Multi-Directional Levels**: Deterministically generated stages (`1–666`) spanning five distinct biomes (*Green Valley*, *Volcanic Caves*, *Frostbite Tundra*, *Kidney Black Market*, and *The Dark Keep*) with branching **West**, **East**, **Sky Canopy**, and **Subterranean Crypt** routes.
@@ -57,6 +67,8 @@ npm run preview
 ## Project Structure
 
 ```text
+├── docs/
+│   └── screenshots/         # Live desktop & mobile screenshots for README
 ├── index.html               # App entry HTML & page metadata
 ├── package.json             # Scripts and dependencies
 ├── src/
